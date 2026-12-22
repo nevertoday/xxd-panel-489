@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 489｜Two-Tone Cutaway: keeps the photo and distils its subject and objects into a pure-white geometric shape and trapezoid base on one bright high-value hue from the photo. Hard-edge flat colour, figure-ground inversion and ultra-fine monoline cut the white shape cleanly, with staggered orthogonal lines and sparse object outlines, zero shading. Symmetrical on the central axis, weight low-centre, only the base bleeds below; top, left and right keep even margins and bare space. White catalogue type, any language, simplified Chinese if used, sets a stacked top-right object, action or place title and tiny English word beside top-left notes and a fresh archival code, no sentimental lines. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-489 or asks for a two-tone cutaway or monoline cutaway from a photo.",
+  "short_description": "双色剖面：把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格",
+  "zh-CN": {
+    "name": "双色剖面",
+    "tagline": "把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格。",
+    "look": "上半留着原照片真实的摄影风貌。下半换成纯色底上的双色极简剖面插画：从照片里提炼主体与物件，概括成纯白几何大形和梯形基座，用硬边平涂、图底反转与极细单线让白形从色场里利落切出，内部以底色错落正交分格、疏朗勾画小物件，不画明暗；色相取照片里的单一主色并随照片而变，锁定高明度鲜亮基调，与纯白形成强对比，干净明快。画面沿中轴对称、重心落在中下，图文占下半大半，仅底部基座从下边出血，上、左、右边留出清楚匀齐的页边距、不碰画边，上方与两侧负空间成片、不添装饰。文字是像画廊图录一样的白字，气质随照片走：右上角叠排标题，取照片里的具体物件、动作或地点，下附一个英文小词；左上角是小字展签注释，配每张另起的档案编号相呼应，不写感悟，语种不限，用到中文时一律用简体，整体呈现克制的当代展陈气质。",
+    "traits": [
+      "高明度鲜亮纯色底",
+      "纯白几何大形与梯形基座",
+      "错落正交分格与极细单线",
+      "中轴对称、仅基座出血",
+      "白字展签与档案编号"
+    ],
+    "good": [
+      "轮廓清楚、带鲜明主色的人像或动物：纯色墙前的人像侧影、凳上的猫、草地上的狗",
+      "造型利落、能展开小物件剖面的静物和植物：一颗柠檬、咖啡杯与碟、盆栽仙人掌、手提包",
+      "结构工整、便于中轴对称归整的小建筑与生活角落：彩色山墙小屋、餐桌与座椅、窗台花瓶",
+      "背景干净、主色集中的开阔小景：绿坡农舍、晴空下的灯塔、亮色墙边的自行车"
+    ],
+    "poor": [
+      "要在插画里保留明暗、渐变、写实质感或多种颜色的需求",
+      "色彩灰暗发闷、抽不出鲜亮主色，或主体细碎杂乱的人群与繁复大景",
+      "要在负空间添装饰、让图文碰边出血，或写感悟、用繁体中文的需求"
+    ]
+  },
+  "en": {
+    "name": "Two-Tone Cutaway",
+    "tagline": "Distils your photo into a pure-white cutaway silhouette and trapezoid base on one bright solid hue.",
+    "look": "The upper half keeps the photograph's true photographic look. The lower half turns it into a minimalist two-tone cutaway illustration on a solid coloured ground: the photo's subject and objects are distilled into a pure-white geometric silhouette and trapezoid base, cut cleanly from the colour field by hard-edge flat colouring, figure-ground inversion and ultra-fine monoline, partitioned inside by staggered orthogonal ground-coloured lines that sparsely outline small objects with no shading; a single main hue is taken from the photo and shifts with each image, locked to a bright high-value vivid key in stark contrast with pure white, clean and lively. Anchored symmetrically on the central axis with weight sitting low-centre, graphics and text occupy most of the lower half, only the bottom base bleeding off the lower edge while top, left and right keep clear even page margins untouched, leaving continuous negative space above and on both sides with no added decoration. The lettering is white like gallery catalogue typography tuned to the photo's mood: a stacked title at the top right names a concrete object, action or place from the photo with a tiny English word below, answered at the top left by small exhibition-label notes and a fresh archival code for each image, with no sentimental lines, in any language and in simplified characters when Chinese is used, giving a restrained contemporary exhibition look.",
+    "traits": [
+      "Bright high-value solid ground",
+      "Pure-white silhouette and trapezoid base",
+      "Staggered orthogonal ultra-fine lines",
+      "Central axis, base-only bleed",
+      "White catalogue notes and archival code"
+    ],
+    "good": [
+      "A portrait or animal with a clear outline and vivid colour: a profile against a red wall, a cat on a wooden stool, a dog on green grass",
+      "Clean-lined still lifes and plants that open into small cutaway objects: a single lemon, a coffee cup and saucer, potted cacti, a handbag",
+      "Tidy small buildings and lived-in corners that balance on a central axis: a gable house, a dining table with chairs, a vase by a window",
+      "Open scenes with a clean backdrop and one strong hue: a farmhouse on a green hill, a lighthouse under a clear sky, a bicycle by a bright wall"
+    ],
+    "poor": [
+      "Requests to keep shading, gradients, realistic texture or multiple colours in the illustration",
+      "Dull, muddy scenes with no vivid main hue, or crowded wide shots where subject and clutter blur together",
+      "Requests to add ornament in the negative space, bleed graphics or type on every side, add sentimental lines, or use traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "二色の断面",
+    "tagline": "写真の主体を鮮やかな単色地の純白の大形と台形台座にまとめ、極細の単線で区切ります。",
+    "look": "上半分は元の写真そのままの佇まいを残します。下半分は単色地に描く二色のミニマルな断面イラストになり、写真の主体と小物を純白の幾何学的な大きな形と台形の台座へ要約し、硬い輪郭のべた塗り、図と地の反転、極細の単線で白の形を色面からくっきり切り出して、内側は地の色の直線で互い違いに直交する仕切りを入れて小物を疎らに描き、陰影はつけず、写真の主役となる一色から取った高い明度の鮮やかな色相が写真ごとに移り変わり、純白と強い対比を作ってすっきり軽やかに見せます。中軸で左右対称に据え、重心を中央やや下に置いて図と文字が下半分の大半を占め、下辺から裁ち落とすのは足元の台座だけにとどめ、上と左右には揃った余白を残して端に触れず、上と両脇に途切れのない負空間を保って飾りは足しません。文字は画廊の図録のような白文字で写真の空気になじませ、右上には写真の具体的な物や動作、場所から取った段組みの題と小さな英単語を重ね、左上には小さな展示ラベルの注釈と一枚ごとに改めるアーカイブ番号を呼応させ、感想は書かず、言語は自由、中国語を使うときは簡体字にして、控えめな現代展示の趣に整えます。",
+    "traits": [
+      "高明度で鮮やかな単色地",
+      "純白の幾何学大形と台形台座",
+      "互い違いの直交仕切りと極細単線",
+      "中軸対称と台座のみの裁ち落とし",
+      "白文字の展示ラベルとアーカイブ番号"
+    ],
+    "good": [
+      "輪郭がはっきりして鮮やかな主色のある人物や動物：赤い壁の前の横顔、木のスツールの猫、芝生の犬",
+      "形が明快で中の小物へ展開しやすい静物や植物：レモン一個、コーヒーカップとソーサー、鉢植えのサボテン、手提げ鞄",
+      "構造が整い中軸で対称にまとめやすい小さな建物や室内の一角：切妻の小屋、食卓と椅子、窓辺の花瓶",
+      "背景がすっきりして主色がまとまった開けた小景：緑の丘の農家、晴天の灯台、鮮やかな壁際の自転車"
+    ],
+    "poor": [
+      "イラスト側に陰影やグラデーション、写実的な質感、複数の色を残したい場合",
+      "色が濁って鮮やかな主色が取りにくく、主体と雑多な物が溶け合う群衆や煩雑な広景",
+      "負空間に飾りを足したい、四辺まで裁ち落としたい、感想文を入れたい、または繁体字の中国語を使いたい場合"
+    ]
+  },
+  "ko": {
+    "name": "두 색 단면",
+    "tagline": "사진의 주체를 선명한 단색 바탕 위 순백의 큰 형태와 사다리꼴 받침으로 모아 아주 가는 선으로 나눕니다.",
+    "look": "위쪽은 원래 사진 그대로의 모습을 남깁니다. 아래쪽은 단색 바탕 위에 그리는 두 색의 미니멀한 단면 일러스트로, 사진 속 주체와 사물을 순백의 기하학적인 큰 형태와 사다리꼴 받침으로 요약하고, 경계가 또렷한 평면 채색과 도형·바탕 반전, 아주 가는 단일선으로 흰 형태를 색면에서 깔끔하게 도려내며, 안쪽은 바탕색 직선으로 엇갈리게 직교 분할해 작은 사물을 성글게 선으로만 그리고 명암은 넣지 않으며, 사진의 주된 한 색에서 뽑은 밝고 선명한 색상이 사진마다 달라져 순백과 강하게 대비되며 산뜻하고 명쾌합니다. 중심축에 맞춰 좌우 대칭으로 놓고 무게중심을 가운데 아래쪽에 두어 그림과 글자가 아래쪽의 대부분을 차지하되, 밑변으로 넘치는 것은 맨 아래 받침뿐이고 위와 왼쪽·오른쪽에는 고른 여백을 남겨 가장자리에 닿지 않으며, 위쪽과 양옆의 이어진 빈 공간에는 장식을 더하지 않습니다. 글자는 갤러리 도록처럼 사진의 분위기에 어울리는 흰 글씨로, 오른쪽 위에는 사진의 구체적인 사물·동작·장소에서 가져온 여러 줄 제목과 그 아래 작은 영어 낱말을 겹쳐 놓고, 왼쪽 위에는 작은 전시 라벨 주석과 이미지마다 새로 붙는 아카이브 번호가 호응하며, 감상 문구는 쓰지 않고 언어는 제한이 없으며 중국어를 쓸 때는 간체로 적어 절제된 동시대 전시의 분위기를 이룹니다.",
+    "traits": [
+      "밝고 선명한 단색 바탕",
+      "순백의 큰 형태와 사다리꼴 받침",
+      "엇갈린 직교 분할과 아주 가는 선",
+      "중심축 대칭과 받침만 밑변 넘침",
+      "도록풍 흰 전시 라벨과 아카이브 번호"
+    ],
+    "good": [
+      "윤곽이 분명하고 선명한 주된 색이 있는 인물이나 동물: 붉은 벽 앞 옆모습, 나무 의자 위 고양이, 잔디 위 강아지",
+      "형태가 깔끔해 안쪽 작은 사물로 풀어내기 좋은 정물과 식물: 레몬 하나, 커피잔과 받침접시, 화분 선인장, 손가방",
+      "구조가 단정해 중심축 대칭으로 정리하기 좋은 작은 건물과 실내 구석: 박공지붕 작은 집, 식탁과 의자, 창가 꽃병",
+      "배경이 깨끗하고 주된 색이 모인 탁 트인 작은 풍경: 푸른 언덕의 농가, 맑은 하늘 아래 등대, 선명한 벽 옆 자전거"
+    ],
+    "poor": [
+      "일러스트에 명암, 그라데이션, 사실적인 질감이나 여러 색을 남기고 싶은 경우",
+      "색이 탁하고 어두워 선명한 주색을 뽑기 어렵거나, 주체와 잡동사니가 뒤섞인 군중과 복잡한 큰 풍경",
+      "빈 공간에 장식을 넣거나, 그림과 글자가 네 변에 닿고 넘치게 하거나, 감상 문구와 번체 중국어를 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "مقطع بلونين",
+    "tagline": "يحوّل صورتك إلى مقطع أبيض نقي وقاعدة بشكل شبه منحرف على لون واحد ساطع، مقسّماً بخطوط مفردة دقيقة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الحقيقي للصورة. ويتحوّل النصف السفلي إلى رسم مقطعي بسيط بلونين على أرضية صافية، إذ يُختزل موضوع الصورة وأغراضها في شكل هندسي أبيض نقي وقاعدة بشكل شبه منحرف، تُفصل بحواف حادة وتلوين مسطّح وعكس للشكل والأرضية وخط مفرد بالغ الدقة، ثم يُقسَّم داخل الشكل بخطوط متعامدة متدرّجة بلون الأرضية ترسم أغراضاً صغيرة بخطوط متباعدة بلا تظليل، ويُستخلص اللون الرئيس الواحد من الصورة فيتغيّر مع كل صورة ضمن نغمة ساطعة عالية الإضاءة وزاهية تصنع تبايناً حاداً مع الأبيض النقي بإحساس نظيف وحيوي. يستقر التكوين بتماثل على المحور الأوسط بثقل في وسط الأسفل، ويشغل الرسم والنص معظم النصف السفلي، ولا يخرج عن الحافة السفلى سوى القاعدة، بينما تبقى الهوامش العلوية واليسرى واليمنى واضحة ومستوية من دون ملامسة الحواف، مع فراغ متصل في الأعلى وعلى الجانبين بلا أي زخرفة مضافة. وتأتي الكتابة بيضاء كحروف كتالوجات المعارض وبمزاج يوافق الصورة: عنوان متراص في أعلى اليمين مأخوذ من غرض أو حركة أو مكان محدد في الصورة وتحته كلمة إنجليزية صغيرة، تقابله في أعلى اليسار ملاحظات بطاقة معرض صغيرة ورمز أرشيفي جديد لكل صورة، من دون عبارات وجدانية، وبأي لغة مع كتابة الصينية بالأحرف المبسطة عند استعمالها، لتصنع جماليات عرض معاصرة متزنة.",
+    "traits": [
+      "أرضية صافية عالية الإضاءة وزاهية",
+      "شكل أبيض وقاعدة بشكل شبه منحرف",
+      "تقسيم متعامد متدرّج وخط مفرد دقيق",
+      "تماثل محوري وخروج القاعدة فقط",
+      "بطاقة معرض بيضاء ورمز أرشيفي"
+    ],
+    "good": [
+      "شخص أو حيوان بمحيط واضح ولون رئيس زاهٍ: صورة جانبية أمام جدار أحمر، قطة على مقعد خشبي، كلب على عشب أخضر",
+      "طبيعة صامتة ونباتات واضحة الخطوط تصلح للتقسيم بأغراض صغيرة: ليمونة واحدة، فنجان قهوة وصحنه، صبار في أصص، حقيبة يد",
+      "مبانٍ صغيرة وزوايا معيشة مرتبة تتوازن على محور أوسط: بيت بواجهة مثلثة، طاولة طعام وكراسٍ، مزهرية قرب نافذة",
+      "مشاهد مفتوحة بخلفية نظيفة ولون بارز واحد: مزرعة على تل أخضر، منارة تحت سماء صافية، دراجة قرب جدار مشرق"
+    ],
+    "poor": [
+      "طلب الإبقاء في الرسم على التظليل أو التدرجات أو الملمس الواقعي أو عدة ألوان",
+      "مشاهد باهتة ومضطربة بلا لون رئيس زاهٍ، أو لقطات واسعة مزدحمة يختلط فيها الموضوع بالفوضى",
+      "طلب إضافة زخارف في الفراغ، أو مدّ الرسم والنص إلى كل الحواف، أو كتابة عبارات وجدانية، أو استعمال الأحرف الصينية التقليدية"
+    ]
+  }
+}
