@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 489｜Two-Tone Cutaway: keeps the photo and distils its subject and objects into a pure-white geometric shape and trapezoid base on one bright high-value hue from the photo. Hard-edge flat colour, figure-ground inversion and ultra-fine monoline cut the white shape cleanly, with staggered orthogonal lines and sparse object outlines, zero shading. Symmetrical on the central axis, weight low-centre, only the base bleeds below; top, left and right keep even margins and bare space. White catalogue type, any language, simplified Chinese if used, sets a stacked top-right object, action or place title and tiny English word beside top-left notes and a fresh archival code, no sentimental lines. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-489 or asks for a two-tone cutaway or monoline cutaway from a photo.",
-  "short_description": "双色剖面：把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格",
+  "short_description": "亮底白剪影·图底反转·展厅主题墙：把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格",
   "zh-CN": {
-    "name": "双色剖面",
+    "name": "亮底白剪影·图底反转·展厅主题墙",
+    "old_name": "双色剖面",
+    "open": "绵羊肚子里装着云朵和毛线球，花盆里摆着书和水壶。画面就用一种亮底配纯白，在白剪影里切出方格。",
+    "points": [
+      {
+        "title": "衣背里外的花穗分了色",
+        "text": "薰衣草田那张里，细小的花穗分了两种颜色。紫底上立着一排白花穗，到了白衣背里，又并排画着紫花穗。白穗和紫穗接成一排，不靠明暗，人就嵌进了花海。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "留住耳标就还是那只羊",
+        "text": "草地绵羊那张，羊肚子里切出了方格，装进了栅栏和毛线球。就算里头大改，只要把蓬松的毛边和耳标这些关键特征留准了，你还是认得出它就是照片里那只羊。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "新手写双色插画，常常忍不住给内部线条加灰色或阴影。其实只要锁死亮底和纯白，用底色去画极细的单线就行。底色细线在白形里切出方格、勾出小物，直接拿底色当线稿。不加明暗，物件再多也利落。",
+    "trick_prompt": "高明度纯色底，主体化为纯白硬边剪影并立于白梯形基座上，用底色极细单线在白形内切出正交方格与小物件，无明暗。",
+    "when": "轮廓完整、主色清楚的照片：草地上的动物、桌面上的盆栽，或者花海里的背影。",
     "tagline": "把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格。",
     "look": "上半留着原照片真实的摄影风貌。下半换成纯色底上的双色极简剖面插画：从照片里提炼主体与物件，概括成纯白几何大形和梯形基座，用硬边平涂、图底反转与极细单线让白形从色场里利落切出，内部以底色错落正交分格、疏朗勾画小物件，不画明暗；色相取照片里的单一主色并随照片而变，锁定高明度鲜亮基调，与纯白形成强对比，干净明快。画面沿中轴对称、重心落在中下，图文占下半大半，仅底部基座从下边出血，上、左、右边留出清楚匀齐的页边距、不碰画边，上方与两侧负空间成片、不添装饰。文字是像画廊图录一样的白字，气质随照片走：右上角叠排标题，取照片里的具体物件、动作或地点，下附一个英文小词；左上角是小字展签注释，配每张另起的档案编号相呼应，不写感悟，语种不限，用到中文时一律用简体，整体呈现克制的当代展陈气质。",
     "traits": [

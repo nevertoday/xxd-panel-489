@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 489"
-  short_description: "双色剖面：把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格"
+  short_description: "亮底白剪影·图底反转·展厅主题墙：把照片主体收成鲜亮纯色底上的纯白大形与梯形基座，用极细单线错落分格"
   default_prompt: "Use $xxd-panel-489 to turn my photo into Two-Tone Cutaway artwork."
